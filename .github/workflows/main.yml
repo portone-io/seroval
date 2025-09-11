@@ -17,17 +17,12 @@ jobs:
           node-version: 22
           cache: "pnpm"
 
-      - name: Clean
-        run: pnpm recursive run clean
-        env:
-          CI: true
-
-      - name: Build
-        run: pnpm recursive run build
+      - name: Typecheck
+        run: pnpm --recursive --parallel typecheck
         env:
           CI: true
 
       - name: Begin Tests
-        run: pnpm recursive run test
+        run: pnpm --recursive --parallel test
         env:
           CI: true
