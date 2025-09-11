@@ -3,7 +3,10 @@ packages:
   - benchmark
 
 catalog:
+  "@types/node": ^22.18.1
+  "@vitest/ui": ^3.2.4
   typescript: ^5.9.2
+  vitest: ^3.2.4
 
 onlyBuiltDependencies:
   - esbuild
