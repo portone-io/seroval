@@ -1,15 +1,15 @@
-import { resolvePlugins } from '../plugin';
-import type { SerovalNode } from '../types';
-import type { CrossAsyncParserContextOptions } from './async';
-import AsyncCrossParserContext from './async';
-import type { CrossDeserializerContextOptions } from './deserializer';
-import CrossDeserializerContext from './deserializer';
-import type { CrossContextOptions, CrossParserContextOptions } from './parser';
-import CrossSerializerContext from './serializer';
-import type { CrossStreamParserContextOptions } from './stream';
-import StreamCrossParserContext from './stream';
-import type { CrossSyncParserContextOptions } from './sync';
-import SyncCrossParserContext from './sync';
+import { resolvePlugins } from '../plugin.ts';
+import type { SerovalNode } from '../types.ts';
+import type { CrossAsyncParserContextOptions } from './async.ts';
+import AsyncCrossParserContext from './async.ts';
+import type { CrossDeserializerContextOptions } from './deserializer.ts';
+import CrossDeserializerContext from './deserializer.ts';
+import type { CrossContextOptions, CrossParserContextOptions } from './parser.ts';
+import CrossSerializerContext from './serializer.ts';
+import type { CrossStreamParserContextOptions } from './stream.ts';
+import StreamCrossParserContext from './stream.ts';
+import type { CrossSyncParserContextOptions } from './sync.ts';
+import SyncCrossParserContext from './sync.ts';
 
 export interface CrossSerializeOptions
   extends CrossSyncParserContextOptions,

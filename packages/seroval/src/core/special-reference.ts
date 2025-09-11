@@ -1,16 +1,18 @@
-import { createEffectfulFunction, createFunction } from './function-string';
+import { createEffectfulFunction, createFunction } from './function-string.ts';
 
 export const ITERATOR = {};
 
 export const ASYNC_ITERATOR = {};
 
-export const enum SpecialReference {
-  MapSentinel = 0,
-  PromiseConstructor = 1,
-  PromiseSuccess = 2,
-  PromiseFailure = 3,
-  StreamConstructor = 4,
-}
+export const SpecialReference = {
+  MapSentinel: 0,
+  PromiseConstructor: 1,
+  PromiseSuccess: 2,
+  PromiseFailure: 3,
+  StreamConstructor: 4,
+} as const;
+
+export type SpecialReference = (typeof SpecialReference)[keyof typeof SpecialReference];
 
 /**
  * Placeholder references

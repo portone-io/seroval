@@ -1,4 +1,4 @@
-import { serialize } from './dist/esm/development/index.mjs';
+import { serialize } from './src/index.ts';
 
 function example() {
   return new Set([

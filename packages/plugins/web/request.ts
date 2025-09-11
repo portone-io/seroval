@@ -1,7 +1,7 @@
 import type { SerovalNode } from 'seroval';
 import { createPlugin } from 'seroval';
-import ReadableStreamPlugin from './readable-stream';
-import HeadersPlugin from './headers';
+import ReadableStreamPlugin from './readable-stream.ts';
+import HeadersPlugin from './headers.ts';
 
 function createRequestOptions(
   current: Request,

@@ -13,7 +13,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 describe('mutual cyclic references', () => {
   describe('serialize', () => {

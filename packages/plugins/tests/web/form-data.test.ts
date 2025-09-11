@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import { FormDataPlugin } from '../../web';
+import { FormDataPlugin } from '../../web/index.ts';
 
 const SYNC_EXAMPLE = new FormData();
 SYNC_EXAMPLE.set('hello', 'world');

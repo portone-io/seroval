@@ -1,5 +1,5 @@
-import { serializeString } from './string';
-import type { SerovalNode } from './types';
+import { serializeString } from './string.ts';
+import type { SerovalNode } from './types.ts';
 
 const { toString: objectToString } = /* @__PURE__ */ Object.prototype;
 
@@ -21,11 +21,13 @@ For more information, please check the "cause" property of this error.`;
 }
 
 export class SerovalError extends Error {
+  public cause: any;
   constructor(
     type: string,
-    public cause: any,
+    cause: any,
   ) {
     super(getErrorMessage(type, cause));
+    this.cause = cause;
   }
 }
 
@@ -48,7 +50,8 @@ export class SerovalDeserializationError extends SerovalError {
 }
 
 export class SerovalUnsupportedTypeError extends Error {
-  constructor(public value: unknown) {
+  public value: unknown;
+  constructor(value: unknown) {
     super(
       `The value ${objectToString.call(value)} of type "${typeof value}" cannot be parsed/serialized.
       
@@ -56,6 +59,7 @@ There are few workarounds for this problem:
 - Transform the value in a way that it can be serialized.
 - If the reference is present on multiple runtimes (isomorphic), you can use the Reference API to map the references.`,
     );
+    this.value = value;
   }
 }
 
@@ -78,7 +82,8 @@ export class SerovalMissingInstanceError extends Error {
 }
 
 export class SerovalMissingReferenceError extends Error {
-  constructor(public value: unknown) {
+  public value: unknown;
+  constructor(value: unknown) {
     super(
       'Missing reference for the value "' +
         objectToString.call(value) +
@@ -86,6 +91,7 @@ export class SerovalMissingReferenceError extends Error {
         typeof value +
         '"',
     );
+    this.value = value;
   }
 }
 

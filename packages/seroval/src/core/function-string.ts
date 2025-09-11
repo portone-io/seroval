@@ -1,4 +1,4 @@
-import { Feature } from './compat';
+import { Feature } from './compat.ts';
 
 export function createFunction(
   features: number,

@@ -1,4 +1,4 @@
-import { serializeString } from './string';
+import { serializeString } from './string.ts';
 
 // Used for mapping isomorphic references
 export const REFERENCES_KEY = '__SEROVAL_REFS__';

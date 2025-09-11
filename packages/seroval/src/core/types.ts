@@ -4,8 +4,8 @@ import type {
   SerovalNodeType,
   SerovalObjectFlags,
   Symbols,
-} from './constants';
-import type { SpecialReference } from './special-reference';
+} from './constants.ts';
+import type { SpecialReference } from './special-reference.ts';
 
 export interface SerovalBaseNode {
   // Type of the node
@@ -49,17 +49,17 @@ export interface SerovalMapRecordNode {
 }
 
 export interface SerovalNumberNode extends SerovalBaseNode {
-  t: SerovalNodeType.Number;
+  t: typeof SerovalNodeType.Number;
   s: number;
 }
 
 export interface SerovalStringNode extends SerovalBaseNode {
-  t: SerovalNodeType.String;
+  t: typeof SerovalNodeType.String;
   s: string;
 }
 
 export interface SerovalConstantNode extends SerovalBaseNode {
-  t: SerovalNodeType.Constant;
+  t: typeof SerovalNodeType.Constant;
   s: SerovalConstant;
 }
 
@@ -69,19 +69,19 @@ export type SerovalPrimitiveNode =
   | SerovalConstantNode;
 
 export interface SerovalIndexedValueNode extends SerovalBaseNode {
-  t: SerovalNodeType.IndexedValue;
+  t: typeof SerovalNodeType.IndexedValue;
   // id
   i: number;
 }
 
 export interface SerovalBigIntNode extends SerovalBaseNode {
-  t: SerovalNodeType.BigInt;
+  t: typeof SerovalNodeType.BigInt;
   // value in string
   s: string;
 }
 
 export interface SerovalDateNode extends SerovalBaseNode {
-  t: SerovalNodeType.Date;
+  t: typeof SerovalNodeType.Date;
   // id (Dates are stateful)
   i: number;
   // value in ISO string
@@ -89,7 +89,7 @@ export interface SerovalDateNode extends SerovalBaseNode {
 }
 
 export interface SerovalRegExpNode extends SerovalBaseNode {
-  t: SerovalNodeType.RegExp;
+  t: typeof SerovalNodeType.RegExp;
   // id (RegExp are stateful)
   i: number;
   // source
@@ -99,7 +99,7 @@ export interface SerovalRegExpNode extends SerovalBaseNode {
 }
 
 export interface SerovalArrayBufferNode extends SerovalBaseNode {
-  t: SerovalNodeType.ArrayBuffer;
+  t: typeof SerovalNodeType.ArrayBuffer;
   // id
   i: number;
   // sequence in bytes
@@ -107,7 +107,7 @@ export interface SerovalArrayBufferNode extends SerovalBaseNode {
 }
 
 export interface SerovalTypedArrayNode extends SerovalBaseNode {
-  t: SerovalNodeType.TypedArray;
+  t: typeof SerovalNodeType.TypedArray;
   // id
   i: number;
   // length
@@ -121,7 +121,7 @@ export interface SerovalTypedArrayNode extends SerovalBaseNode {
 }
 
 export interface SerovalBigIntTypedArrayNode extends SerovalBaseNode {
-  t: SerovalNodeType.BigIntTypedArray;
+  t: typeof SerovalNodeType.BigIntTypedArray;
   i: number;
   // length
   l: number;
@@ -141,7 +141,7 @@ export type SerovalSemiPrimitiveNode =
   | SerovalBigIntTypedArrayNode;
 
 export interface SerovalSetNode extends SerovalBaseNode {
-  t: SerovalNodeType.Set;
+  t: typeof SerovalNodeType.Set;
   // id
   i: number;
   // Size of Set
@@ -151,7 +151,7 @@ export interface SerovalSetNode extends SerovalBaseNode {
 }
 
 export interface SerovalMapNode extends SerovalBaseNode {
-  t: SerovalNodeType.Map;
+  t: typeof SerovalNodeType.Map;
   i: number;
   // key/value pairs
   e: SerovalMapRecordNode;
@@ -159,7 +159,7 @@ export interface SerovalMapNode extends SerovalBaseNode {
 }
 
 export interface SerovalArrayNode extends SerovalBaseNode {
-  t: SerovalNodeType.Array;
+  t: typeof SerovalNodeType.Array;
   // size of array
   l: number;
   // items
@@ -169,7 +169,7 @@ export interface SerovalArrayNode extends SerovalBaseNode {
 }
 
 export interface SerovalObjectNode extends SerovalBaseNode {
-  t: SerovalNodeType.Object;
+  t: typeof SerovalNodeType.Object;
   // key/value pairs
   p: SerovalObjectRecordNode;
   i: number;
@@ -177,7 +177,7 @@ export interface SerovalObjectNode extends SerovalBaseNode {
 }
 
 export interface SerovalNullConstructorNode extends SerovalBaseNode {
-  t: SerovalNodeType.NullConstructor;
+  t: typeof SerovalNodeType.NullConstructor;
   // key/value pairs
   p: SerovalObjectRecordNode;
   i: number;
@@ -185,7 +185,7 @@ export interface SerovalNullConstructorNode extends SerovalBaseNode {
 }
 
 export interface SerovalPromiseNode extends SerovalBaseNode {
-  t: SerovalNodeType.Promise;
+  t: typeof SerovalNodeType.Promise;
   s: 0 | 1;
   // resolved value
   f: SerovalNode;
@@ -193,7 +193,7 @@ export interface SerovalPromiseNode extends SerovalBaseNode {
 }
 
 export interface SerovalErrorNode extends SerovalBaseNode {
-  t: SerovalNodeType.Error;
+  t: typeof SerovalNodeType.Error;
   // constructor name
   s: ErrorConstructorTag;
   // message
@@ -204,7 +204,7 @@ export interface SerovalErrorNode extends SerovalBaseNode {
 }
 
 export interface SerovalAggregateErrorNode extends SerovalBaseNode {
-  t: SerovalNodeType.AggregateError;
+  t: typeof SerovalNodeType.AggregateError;
   i: number;
   // message
   m: string;
@@ -213,20 +213,20 @@ export interface SerovalAggregateErrorNode extends SerovalBaseNode {
 }
 
 export interface SerovalWKSymbolNode extends SerovalBaseNode {
-  t: SerovalNodeType.WKSymbol;
+  t: typeof SerovalNodeType.WKSymbol;
   i: number;
   s: Symbols;
 }
 
 export interface SerovalReferenceNode extends SerovalBaseNode {
-  t: SerovalNodeType.Reference;
+  t: typeof SerovalNodeType.Reference;
   i: number;
   // id of the reference in the map
   s: string;
 }
 
 export interface SerovalDataViewNode extends SerovalBaseNode {
-  t: SerovalNodeType.DataView;
+  t: typeof SerovalNodeType.DataView;
   i: number;
   // byte length
   l: number;
@@ -237,32 +237,32 @@ export interface SerovalDataViewNode extends SerovalBaseNode {
 }
 
 export interface SerovalBoxedNode extends SerovalBaseNode {
-  t: SerovalNodeType.Boxed;
+  t: typeof SerovalNodeType.Boxed;
   i: number;
   f: SerovalNode;
 }
 
 export interface SerovalPromiseConstructorNode extends SerovalBaseNode {
-  t: SerovalNodeType.PromiseConstructor;
+  t: typeof SerovalNodeType.PromiseConstructor;
   i: number;
   s: number;
   f: SerovalNodeWithID;
 }
 
 export interface SerovalPromiseResolveNode extends SerovalBaseNode {
-  t: SerovalNodeType.PromiseSuccess;
+  t: typeof SerovalNodeType.PromiseSuccess;
   i: number;
   a: [resolver: SerovalNodeWithID, resolved: SerovalNode];
 }
 
 export interface SerovalPromiseRejectNode extends SerovalBaseNode {
-  t: SerovalNodeType.PromiseFailure;
+  t: typeof SerovalNodeType.PromiseFailure;
   i: number;
   a: [resolver: SerovalNodeWithID, resolved: SerovalNode];
 }
 
 export interface SerovalPluginNode extends SerovalBaseNode {
-  t: SerovalNodeType.Plugin;
+  t: typeof SerovalNodeType.Plugin;
   i: number;
   // value
   s: unknown;
@@ -274,36 +274,36 @@ export interface SerovalPluginNode extends SerovalBaseNode {
  * Represents special values as placeholders
  */
 export interface SerovalSpecialReferenceNode extends SerovalBaseNode {
-  t: SerovalNodeType.SpecialReference;
+  t: typeof SerovalNodeType.SpecialReference;
   i: number;
   s: SpecialReference;
 }
 
 export interface SerovalIteratorFactoryNode extends SerovalBaseNode {
-  t: SerovalNodeType.IteratorFactory;
+  t: typeof SerovalNodeType.IteratorFactory;
   i: number;
   f: SerovalNodeWithID;
 }
 
 export interface SerovalIteratorFactoryInstanceNode extends SerovalBaseNode {
-  t: SerovalNodeType.IteratorFactoryInstance;
+  t: typeof SerovalNodeType.IteratorFactoryInstance;
   a: [instance: SerovalNodeWithID, sequence: SerovalNode];
 }
 
 export interface SerovalAsyncIteratorFactoryNode extends SerovalBaseNode {
-  t: SerovalNodeType.AsyncIteratorFactory;
+  t: typeof SerovalNodeType.AsyncIteratorFactory;
   i: number;
   a: [promise: SerovalNodeWithID, symbol: SerovalNodeWithID];
 }
 
 export interface SerovalAsyncIteratorFactoryInstanceNode
   extends SerovalBaseNode {
-  t: SerovalNodeType.AsyncIteratorFactoryInstance;
+  t: typeof SerovalNodeType.AsyncIteratorFactoryInstance;
   a: [instance: SerovalNodeWithID, sequence: SerovalNode];
 }
 
 export interface SerovalStreamConstructorNode extends SerovalBaseNode {
-  t: SerovalNodeType.StreamConstructor;
+  t: typeof SerovalNodeType.StreamConstructor;
   i: number;
   a: SerovalNode[];
   // special reference to the constructor
@@ -311,21 +311,21 @@ export interface SerovalStreamConstructorNode extends SerovalBaseNode {
 }
 
 export interface SerovalStreamNextNode extends SerovalBaseNode {
-  t: SerovalNodeType.StreamNext;
+  t: typeof SerovalNodeType.StreamNext;
   i: number;
   // Next value
   f: SerovalNode;
 }
 
 export interface SerovalStreamThrowNode extends SerovalBaseNode {
-  t: SerovalNodeType.StreamThrow;
+  t: typeof SerovalNodeType.StreamThrow;
   i: number;
   // Throw value
   f: SerovalNode;
 }
 
 export interface SerovalStreamReturnNode extends SerovalBaseNode {
-  t: SerovalNodeType.StreamReturn;
+  t: typeof SerovalNodeType.StreamReturn;
   i: number;
   // Return value
   f: SerovalNode;

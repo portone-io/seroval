@@ -1,4 +1,4 @@
-import { toCrossJSONStream, fromCrossJSON, crossSerializeStream } from "./dist/esm/development/index.mjs";
+import { toCrossJSONStream, fromCrossJSON, crossSerializeStream } from "./src/index.ts";
 
 const delay = (delay, value) => new Promise((resolve) => {
   setTimeout(() => resolve(value), delay)

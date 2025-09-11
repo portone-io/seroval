@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import { DOMExceptionPlugin } from '../../web';
+import { DOMExceptionPlugin } from '../../web/index.ts';
 
 const EXAMPLE_MESSAGE = 'This is an example message.';
 const EXAMPLE_NAME = 'Example';

@@ -10,7 +10,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import ResponsePlugin from '../../web/response';
+import ResponsePlugin from '../../web/response.ts';
 
 const EXAMPLE_BODY = 'Hello World!';
 

@@ -13,7 +13,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const EXAMPLE = 9007199254740991n;
 

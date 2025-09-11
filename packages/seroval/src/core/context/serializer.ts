@@ -1,4 +1,4 @@
-import { Feature } from '../compat';
+import { Feature } from '../compat.ts';
 import {
   CONSTANT_STRING,
   ERROR_CONSTRUCTOR_STRING,
@@ -6,16 +6,16 @@ import {
   SYMBOL_STRING,
   SerovalNodeType,
   SerovalObjectFlags,
-} from '../constants';
+} from '../constants.ts';
 import {
   SerovalMissingPluginError,
   SerovalSerializationError,
   SerovalUnsupportedNodeError,
-} from '../errors';
-import { createEffectfulFunction, createFunction } from '../function-string';
-import { REFERENCES_KEY } from '../keys';
-import type { Plugin, PluginAccessOptions, SerovalMode } from '../plugin';
-import { serializeSpecialReferenceValue } from '../special-reference';
+} from '../errors.ts';
+import { createEffectfulFunction, createFunction } from '../function-string.ts';
+import { REFERENCES_KEY } from '../keys.ts';
+import type { Plugin, PluginAccessOptions, SerovalMode } from '../plugin.ts';
+import { serializeSpecialReferenceValue } from '../special-reference.ts';
 import type {
   SerovalAggregateErrorNode,
   SerovalArrayBufferNode,
@@ -52,39 +52,41 @@ import type {
   SerovalStreamThrowNode,
   SerovalTypedArrayNode,
   SerovalWKSymbolNode,
-} from '../types';
-import { isValidIdentifier } from '../utils/is-valid-identifier';
+} from '../types.ts';
+import { isValidIdentifier } from '../utils/is-valid-identifier.ts';
 
-const enum AssignmentType {
-  Index = 0,
-  Add = 1,
-  Set = 2,
-  Delete = 3,
-}
+const AssignmentType = {
+  Index: 0,
+  Add: 1,
+  Set: 2,
+  Delete: 3,
+} as const;
+
+export type AssignmentType = (typeof AssignmentType)[keyof typeof AssignmentType];
 
 interface IndexAssignment {
-  t: AssignmentType.Index;
+  t: typeof AssignmentType.Index;
   s: string;
   k: undefined;
   v: string;
 }
 
 interface SetAssignment {
-  t: AssignmentType.Set;
+  t: typeof AssignmentType.Set;
   s: string;
   k: string;
   v: string;
 }
 
 interface AddAssignment {
-  t: AssignmentType.Add;
+  t: typeof AssignmentType.Add;
   s: string;
   k: undefined;
   v: string;
 }
 
 interface DeleteAssignment {
-  t: AssignmentType.Delete;
+  t: typeof AssignmentType.Delete;
   s: string;
   k: string;
   v: undefined;

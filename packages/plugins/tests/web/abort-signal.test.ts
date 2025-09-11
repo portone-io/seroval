@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import { AbortSignalPlugin } from '../../web';
+import { AbortSignalPlugin } from '../../web/index.ts';
 
 const delayedAbortSignal = () => {
   const controller = new AbortController();

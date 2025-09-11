@@ -10,7 +10,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 describe('boxed boolean', () => {
   describe('serialize', () => {

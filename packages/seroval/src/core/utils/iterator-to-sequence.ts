@@ -1,4 +1,4 @@
-import { NIL } from "../constants";
+import { NIL } from "../constants.ts";
 
 export interface Sequence {
   v: unknown[];

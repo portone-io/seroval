@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import URLPlugin from '../../web/url';
+import URLPlugin from '../../web/url.ts';
 
 const EXAMPLE = new URL('https://github.com/lxsmnsyc/seroval?hello=world');
 

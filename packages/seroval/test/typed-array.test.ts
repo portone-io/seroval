@@ -13,7 +13,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const EXAMPLE = new Uint32Array([
   0xffffffff, 0xffffffff, 0xffffffff, 0xffffffff,

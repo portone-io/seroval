@@ -1,5 +1,5 @@
-import type { Deferred } from './utils/deferred';
-import { createDeferred } from './utils/deferred';
+import type { Deferred } from './utils/deferred.ts';
+import { createDeferred } from './utils/deferred.ts';
 
 interface StreamListener<T> {
   next(value: T): void;

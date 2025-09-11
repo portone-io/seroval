@@ -1,5 +1,5 @@
-import type { SerovalNodeType } from './constants';
-import type { SerovalNode } from './types';
+import type { SerovalNodeType } from './constants.ts';
+import type { SerovalNode } from './types.ts';
 
 type ExtractedNodeType<T extends SerovalNodeType> = Extract<
   SerovalNode,

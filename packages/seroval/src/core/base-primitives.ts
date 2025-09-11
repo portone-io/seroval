@@ -1,14 +1,14 @@
-import type { WellKnownSymbols } from './constants';
-import { INV_SYMBOL_REF, NIL, SerovalNodeType } from './constants';
+import type { WellKnownSymbols } from './constants.ts';
+import { INV_SYMBOL_REF, NIL, SerovalNodeType } from './constants.ts';
 import {
   INFINITY_NODE,
   NAN_NODE,
   NEG_INFINITY_NODE,
   NEG_ZERO_NODE,
-} from './literals';
-import { createSerovalNode } from './node';
-import { getReferenceID } from './reference';
-import { serializeString } from './string';
+} from './literals.ts';
+import { createSerovalNode } from './node.ts';
+import { getReferenceID } from './reference.ts';
+import { serializeString } from './string.ts';
 import type {
   SerovalAggregateErrorNode,
   SerovalArrayBufferNode,
@@ -38,13 +38,13 @@ import type {
   SerovalStringNode,
   SerovalTypedArrayNode,
   SerovalWKSymbolNode,
-} from './types';
-import { getErrorConstructor } from './utils/error';
-import { getObjectFlag } from './utils/get-object-flag';
+} from './types.ts';
+import { getErrorConstructor } from './utils/error.ts';
+import { getObjectFlag } from './utils/get-object-flag.ts';
 import type {
   BigIntTypedArrayValue,
   TypedArrayValue,
-} from './utils/typed-array';
+} from './utils/typed-array.ts';
 
 export function createNumberNode(
   value: number,

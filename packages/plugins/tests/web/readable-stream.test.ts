@@ -10,7 +10,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import ReadableStreamPlugin from '../../web/readable-stream';
+import ReadableStreamPlugin from '../../web/readable-stream.ts';
 
 describe('ReadableStream', () => {
   describe('serializeAsync', () => {

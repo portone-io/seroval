@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { SerovalNode } from '../src';
+import type { SerovalNode } from '../src/index.ts';
 import {
   createPlugin,
   crossSerialize,
@@ -15,7 +15,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const BufferPlugin = createPlugin<Buffer, SerovalNode>({
   tag: 'Buffer',

@@ -1,15 +1,15 @@
-import { SerovalNodeType } from '../constants';
-import type { BaseSerializerContextOptions } from '../context/serializer';
-import BaseSerializerContext from '../context/serializer';
-import { SerovalUnsupportedNodeError } from '../errors';
-import type { SerovalMode } from '../plugin';
+import { SerovalNodeType } from '../constants.ts';
+import type { BaseSerializerContextOptions } from '../context/serializer.ts';
+import BaseSerializerContext from '../context/serializer.ts';
+import { SerovalUnsupportedNodeError } from '../errors.ts';
+import type { SerovalMode } from '../plugin.ts';
 import type {
   SerovalNode,
   SerovalPromiseConstructorNode,
   SerovalPromiseRejectNode,
   SerovalPromiseResolveNode,
-} from '../types';
-import getIdentifier from '../utils/get-identifier';
+} from '../types.ts';
+import getIdentifier from '../utils/get-identifier.ts';
 
 export type VanillaSerializerContextOptions = BaseSerializerContextOptions;
 

@@ -1,6 +1,6 @@
 import type { SerovalNode } from 'seroval';
 import { createPlugin } from 'seroval';
-import FilePlugin from './file';
+import FilePlugin from './file.ts';
 
 type FormDataInit = [key: string, value: FormDataEntryValue][];
 

@@ -7,24 +7,24 @@ import {
   createStreamReturnNode,
   createStreamThrowNode,
   createStringNode,
-} from '../../base-primitives';
-import { NIL, SerovalNodeType } from '../../constants';
-import { FALSE_NODE, TRUE_NODE } from '../../literals';
-import { createSerovalNode } from '../../node';
-import { SpecialReference } from '../../special-reference';
-import type { Stream } from '../../stream';
-import { createStreamFromAsyncIterable } from '../../stream';
-import { serializeString } from '../../string';
+} from '../../base-primitives.ts';
+import { NIL, SerovalNodeType } from '../../constants.ts';
+import { FALSE_NODE, TRUE_NODE } from '../../literals.ts';
+import { createSerovalNode } from '../../node.ts';
+import { SpecialReference } from '../../special-reference.ts';
+import type { Stream } from '../../stream.ts';
+import { createStreamFromAsyncIterable } from '../../stream.ts';
+import { serializeString } from '../../string.ts';
 import type {
   SerovalNode,
   SerovalObjectRecordKey,
   SerovalObjectRecordNode,
   SerovalPluginNode,
   SerovalPromiseConstructorNode,
-} from '../../types';
-import { iteratorToSequence } from '../../utils/iterator-to-sequence';
-import type { BaseSyncParserContextOptions } from './sync';
-import BaseSyncParserContext from './sync';
+} from '../../types.ts';
+import { iteratorToSequence } from '../../utils/iterator-to-sequence.ts';
+import type { BaseSyncParserContextOptions } from './sync.ts';
+import BaseSyncParserContext from './sync.ts';
 
 export interface BaseStreamParserContextOptions
   extends BaseSyncParserContextOptions {

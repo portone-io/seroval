@@ -7,5 +7,12 @@ export function toString(data: unknown) {
 }
 
 export function fromString(str: string) {
-  return decode(str);
+  const encoded = encode(str);
+  return decode(encoded.pipeThrough(new TransformStream({
+    transform(chunk, controller) {
+      for (const char of chunk) {
+        controller.enqueue(char);
+      }
+    },
+  })));
 }

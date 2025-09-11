@@ -1,6 +1,6 @@
-import type { BaseParserContextOptions } from '../context/parser';
-import BaseAsyncParserContext from '../context/parser/async';
-import type { SerovalMode } from '../plugin';
+import type { BaseParserContextOptions } from '../context/parser.ts';
+import BaseAsyncParserContext from '../context/parser/async.ts';
+import type { SerovalMode } from '../plugin.ts';
 
 export type AsyncParserContextOptions = Omit<BaseParserContextOptions, 'refs'>;
 

@@ -13,7 +13,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const BUFFER = new ArrayBuffer(16);
 const EXAMPLE = new DataView(BUFFER, 0);

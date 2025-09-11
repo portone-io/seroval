@@ -1,6 +1,6 @@
-import type { BaseDeserializerOptions } from '../context/deserializer';
-import BaseDeserializerContext from '../context/deserializer';
-import type { SerovalMode } from '../plugin';
+import type { BaseDeserializerOptions } from '../context/deserializer.ts';
+import BaseDeserializerContext from '../context/deserializer.ts';
+import type { SerovalMode } from '../plugin.ts';
 
 export type CrossDeserializerContextOptions = BaseDeserializerOptions;
 

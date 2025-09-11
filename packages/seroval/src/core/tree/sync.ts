@@ -1,6 +1,6 @@
-import BaseSyncParserContext from '../context/parser/sync';
-import type { BaseParserContextOptions } from '../context/parser';
-import type { SerovalMode } from '../plugin';
+import BaseSyncParserContext from '../context/parser/sync.ts';
+import type { BaseParserContextOptions } from '../context/parser.ts';
+import type { SerovalMode } from '../plugin.ts';
 
 export type SyncParserContextOptions = Omit<BaseParserContextOptions, 'refs'>;
 

@@ -17,21 +17,21 @@ import {
   createStreamConstructorNode,
   createStringNode,
   createTypedArrayNode,
-} from '../../base-primitives';
-import { Feature } from '../../compat';
-import { NIL } from '../../constants';
-import { SerovalParserError, SerovalUnsupportedTypeError } from '../../errors';
+} from '../../base-primitives.ts';
+import { Feature } from '../../compat.ts';
+import { NIL } from '../../constants.ts';
+import { SerovalParserError, SerovalUnsupportedTypeError } from '../../errors.ts';
 import {
   FALSE_NODE,
   NULL_NODE,
   TRUE_NODE,
   UNDEFINED_NODE,
-} from '../../literals';
-import { OpaqueReference } from '../../opaque-reference';
-import { SpecialReference } from '../../special-reference';
-import type { Stream } from '../../stream';
-import { createStream, isStream } from '../../stream';
-import { serializeString } from '../../string';
+} from '../../literals.ts';
+import { OpaqueReference } from '../../opaque-reference.ts';
+import { SpecialReference } from '../../special-reference.ts';
+import type { Stream } from '../../stream.ts';
+import { createStream, isStream } from '../../stream.ts';
+import { serializeString } from '../../string.ts';
 import type {
   SerovalAggregateErrorNode,
   SerovalArrayNode,
@@ -49,15 +49,15 @@ import type {
   SerovalPromiseConstructorNode,
   SerovalSetNode,
   SerovalTypedArrayNode,
-} from '../../types';
-import { getErrorOptions } from '../../utils/error';
-import { iteratorToSequence } from '../../utils/iterator-to-sequence';
+} from '../../types.ts';
+import { getErrorOptions } from '../../utils/error.ts';
+import { iteratorToSequence } from '../../utils/iterator-to-sequence.ts';
 import type {
   BigIntTypedArrayValue,
   TypedArrayValue,
-} from '../../utils/typed-array';
-import type { BaseParserContextOptions } from '../parser';
-import { BaseParserContext, ParserNodeType } from '../parser';
+} from '../../utils/typed-array.ts';
+import type { BaseParserContextOptions } from '../parser.ts';
+import { BaseParserContext, ParserNodeType } from '../parser.ts';
 
 type ObjectLikeNode = SerovalObjectNode | SerovalNullConstructorNode;
 

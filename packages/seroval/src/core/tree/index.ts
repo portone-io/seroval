@@ -1,11 +1,11 @@
-import { type PluginAccessOptions, resolvePlugins } from '../plugin';
-import type { SerovalNode } from '../types';
-import type { AsyncParserContextOptions } from './async';
-import AsyncParserContext from './async';
-import VanillaDeserializerContext from './deserializer';
-import VanillaSerializerContext from './serializer';
-import type { SyncParserContextOptions } from './sync';
-import SyncParserContext from './sync';
+import { type PluginAccessOptions, resolvePlugins } from '../plugin.ts';
+import type { SerovalNode } from '../types.ts';
+import type { AsyncParserContextOptions } from './async.ts';
+import AsyncParserContext from './async.ts';
+import VanillaDeserializerContext from './deserializer.ts';
+import VanillaSerializerContext from './serializer.ts';
+import type { SyncParserContextOptions } from './sync.ts';
+import SyncParserContext from './sync.ts';
 
 export function serialize<T>(
   source: T,

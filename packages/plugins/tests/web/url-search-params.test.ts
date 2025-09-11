@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import URLSearchParamsPlugin from '../../web/url-search-params';
+import URLSearchParamsPlugin from '../../web/url-search-params.ts';
 
 const EXAMPLE = new URLSearchParams('hello=world&foo=bar');
 

@@ -1,10 +1,10 @@
-import { crossSerializeStream } from './cross';
+import { crossSerializeStream } from './cross/index.ts';
 import {
   resolvePlugins,
   type Plugin,
   type PluginAccessOptions,
-} from './plugin';
-import { serializeString } from './string';
+} from './plugin.ts';
+import { serializeString } from './string.ts';
 
 export interface SerializerOptions extends PluginAccessOptions {
   globalIdentifier: string;
@@ -30,8 +30,11 @@ export default class Serializer {
 
   private plugins?: Plugin<any, any>[];
 
-  constructor(private options: SerializerOptions) {
+  private options: SerializerOptions;
+
+  constructor(options: SerializerOptions) {
     this.plugins = resolvePlugins(options.plugins);
+    this.options = options;
   }
 
   keys = new Set<string>();

@@ -13,7 +13,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const EXAMPLE = new Date('2023-03-14T11:16:24.879Z');
 

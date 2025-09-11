@@ -13,7 +13,7 @@ import {
   toCrossJSONAsync,
   toCrossJSONStream,
   toJSON,
-} from '../src';
+} from '../src/index.ts';
 
 const EXAMPLE = {
   transparent: 'This is transparent',

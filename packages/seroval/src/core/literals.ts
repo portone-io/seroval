@@ -1,6 +1,6 @@
-import { NIL, SerovalConstant, SerovalNodeType } from './constants';
-import { createSerovalNode } from './node';
-import type { SerovalConstantNode } from './types';
+import { NIL, SerovalConstant, SerovalNodeType } from './constants.ts';
+import { createSerovalNode } from './node.ts';
+import type { SerovalConstantNode } from './types.ts';
 
 function createConstantNode(value: SerovalConstant): SerovalConstantNode {
   return createSerovalNode(

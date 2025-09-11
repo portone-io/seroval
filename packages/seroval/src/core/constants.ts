@@ -1,74 +1,82 @@
-export const enum SerovalConstant {
-  Null = 0,
-  Undefined = 1,
-  True = 2,
-  False = 3,
-  NegZero = 4,
-  Inf = 5,
-  NegInf = 6,
-  Nan = 7,
-}
+export const SerovalConstant = {
+  Null: 0,
+  Undefined: 1,
+  True: 2,
+  False: 3,
+  NegZero: 4,
+  Inf: 5,
+  NegInf: 6,
+  Nan: 7,
+} as const;
 
-export const enum SerovalNodeType {
-  Number = 0,
-  String = 1,
-  Constant = 2,
-  BigInt = 3,
-  IndexedValue = 4,
-  Date = 5,
-  RegExp = 6,
-  Set = 7,
-  Map = 8,
-  Array = 9,
-  Object = 10,
-  NullConstructor = 11,
-  Promise = 12,
-  Error = 13,
-  AggregateError = 14,
-  TypedArray = 15,
-  BigIntTypedArray = 16,
-  WKSymbol = 17,
-  Reference = 18,
-  ArrayBuffer = 19,
-  DataView = 20,
-  Boxed = 21,
-  PromiseConstructor = 22,
-  PromiseSuccess = 23,
-  PromiseFailure = 24,
-  Plugin = 25,
-  SpecialReference = 26,
-  IteratorFactory = 27,
-  IteratorFactoryInstance = 28,
-  AsyncIteratorFactory = 29,
-  AsyncIteratorFactoryInstance = 30,
-  StreamConstructor = 31,
-  StreamNext = 32,
-  StreamThrow = 33,
-  StreamReturn = 34,
-}
+export type SerovalConstant = (typeof SerovalConstant)[keyof typeof SerovalConstant];
 
-export const enum SerovalObjectFlags {
-  None = 0,
-  NonExtensible = 1,
-  Sealed = 2,
-  Frozen = 3,
-}
+export const SerovalNodeType = {
+  Number: 0,
+  String: 1,
+  Constant: 2,
+  BigInt: 3,
+  IndexedValue: 4,
+  Date: 5,
+  RegExp: 6,
+  Set: 7,
+  Map: 8,
+  Array: 9,
+  Object: 10,
+  NullConstructor: 11,
+  Promise: 12,
+  Error: 13,
+  AggregateError: 14,
+  TypedArray: 15,
+  BigIntTypedArray: 16,
+  WKSymbol: 17,
+  Reference: 18,
+  ArrayBuffer: 19,
+  DataView: 20,
+  Boxed: 21,
+  PromiseConstructor: 22,
+  PromiseSuccess: 23,
+  PromiseFailure: 24,
+  Plugin: 25,
+  SpecialReference: 26,
+  IteratorFactory: 27,
+  IteratorFactoryInstance: 28,
+  AsyncIteratorFactory: 29,
+  AsyncIteratorFactoryInstance: 30,
+  StreamConstructor: 31,
+  StreamNext: 32,
+  StreamThrow: 33,
+  StreamReturn: 34,
+} as const;
 
-export const enum Symbols {
-  AsyncIterator = 0,
-  HasInstance = 1,
-  IsConcatSpreadable = 2,
-  Iterator = 3,
-  Match = 4,
-  MatchAll = 5,
-  Replace = 6,
-  Search = 7,
-  Species = 8,
-  Split = 9,
-  ToPrimitive = 10,
-  ToStringTag = 11,
-  Unscopables = 12,
-}
+export type SerovalNodeType = (typeof SerovalNodeType)[keyof typeof SerovalNodeType];
+
+export const SerovalObjectFlags = {
+  None: 0,
+  NonExtensible: 1,
+  Sealed: 2,
+  Frozen: 3,
+} as const;
+
+export type SerovalObjectFlags = (typeof SerovalObjectFlags)[keyof typeof SerovalObjectFlags];
+
+export const Symbols = {
+  AsyncIterator: 0,
+  HasInstance: 1,
+  IsConcatSpreadable: 2,
+  Iterator: 3,
+  Match: 4,
+  MatchAll: 5,
+  Replace: 6,
+  Search: 7,
+  Species: 8,
+  Split: 9,
+  ToPrimitive: 10,
+  ToStringTag: 11,
+  Unscopables: 12,
+} as const;
+
+export type Symbols = (typeof Symbols)[keyof typeof Symbols];
 
 export const SYMBOL_STRING: Record<Symbols, string> = {
   [Symbols.AsyncIterator]: 'Symbol.asyncIterator',
@@ -142,15 +150,17 @@ export const CONSTANT_VAL: Record<SerovalConstant, unknown> = {
   [SerovalConstant.Nan]: Number.NaN,
 };
 
-export const enum ErrorConstructorTag {
-  Error = 0,
-  EvalError = 1,
-  RangeError = 2,
-  ReferenceError = 3,
-  SyntaxError = 4,
-  TypeError = 5,
-  URIError = 6,
-}
+export const ErrorConstructorTag = {
+  Error: 0,
+  EvalError: 1,
+  RangeError: 2,
+  ReferenceError: 3,
+  SyntaxError: 4,
+  TypeError: 5,
+  URIError: 6,
+} as const;
+
+export type ErrorConstructorTag = (typeof ErrorConstructorTag)[keyof typeof ErrorConstructorTag];
 
 export const ERROR_CONSTRUCTOR_STRING: Record<ErrorConstructorTag, string> = {
   [ErrorConstructorTag.Error]: 'Error',

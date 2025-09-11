@@ -11,7 +11,7 @@ import {
   toCrossJSONAsync,
   toCrossJSONStream,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const EXAMPLE = {
   title: 'Hello World',

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { Feature, serializeAsync } from '../src';
+import { Feature, serializeAsync } from '../src/index.ts';
 
 describe('Promise', () => {
   describe('compat', () => {

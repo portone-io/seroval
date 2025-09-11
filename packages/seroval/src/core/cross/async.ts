@@ -1,6 +1,6 @@
-import BaseAsyncParserContext from '../context/parser/async';
-import type { SerovalMode } from '../plugin';
-import type { CrossParserContextOptions } from './parser';
+import BaseAsyncParserContext from '../context/parser/async.ts';
+import type { SerovalMode } from '../plugin.ts';
+import type { CrossParserContextOptions } from './parser.ts';
 
 export type CrossAsyncParserContextOptions = CrossParserContextOptions;
 

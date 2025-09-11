@@ -2,20 +2,20 @@ import {
   createIndexedValueNode,
   createReferenceNode,
   createWKSymbolNode,
-} from '../base-primitives';
-import { ALL_ENABLED } from '../compat';
-import type { WellKnownSymbols } from '../constants';
-import { INV_SYMBOL_REF, NIL, SerovalNodeType } from '../constants';
-import { SerovalUnsupportedTypeError } from '../errors';
-import { createSerovalNode } from '../node';
-import type { Plugin, PluginAccessOptions, SerovalMode } from '../plugin';
-import { hasReferenceID } from '../reference';
+} from '../base-primitives.ts';
+import { ALL_ENABLED } from '../compat.ts';
+import type { WellKnownSymbols } from '../constants.ts';
+import { INV_SYMBOL_REF, NIL, SerovalNodeType } from '../constants.ts';
+import { SerovalUnsupportedTypeError } from '../errors.ts';
+import { createSerovalNode } from '../node.ts';
+import type { Plugin, PluginAccessOptions, SerovalMode } from '../plugin.ts';
+import { hasReferenceID } from '../reference.ts';
 import {
   ASYNC_ITERATOR,
   ITERATOR,
   SPECIAL_REFS,
   SpecialReference,
-} from '../special-reference';
+} from '../special-reference.ts';
 import type {
   SerovalAsyncIteratorFactoryNode,
   SerovalIndexedValueNode,
@@ -29,33 +29,35 @@ import type {
   SerovalReferenceNode,
   SerovalSpecialReferenceNode,
   SerovalWKSymbolNode,
-} from '../types';
-import assert from '../utils/assert';
-import { getObjectFlag } from '../utils/get-object-flag';
+} from '../types.ts';
+import assert from '../utils/assert.ts';
+import { getObjectFlag } from '../utils/get-object-flag.ts';
 
 export interface BaseParserContextOptions extends PluginAccessOptions {
   disabledFeatures?: number;
   refs?: Map<unknown, number>;
 }
 
-export const enum ParserNodeType {
-  Fresh = 0,
-  Indexed = 1,
-  Referenced = 2,
-}
+export const ParserNodeType = {
+  Fresh: 0,
+  Indexed: 1,
+  Referenced: 2,
+} as const;
+
+export type ParserNodeType = (typeof ParserNodeType)[keyof typeof ParserNodeType];
 
 export interface FreshNode {
-  type: ParserNodeType.Fresh;
+  type: typeof ParserNodeType.Fresh;
   value: number;
 }
 
 export interface IndexedNode {
-  type: ParserNodeType.Indexed;
+  type: typeof ParserNodeType.Indexed;
   value: SerovalIndexedValueNode;
 }
 
 export interface ReferencedNode {
-  type: ParserNodeType.Referenced;
+  type: typeof ParserNodeType.Referenced;
   value: SerovalReferenceNode;
 }
 

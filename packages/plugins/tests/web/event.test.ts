@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import EventPlugin from '../../web/event';
+import EventPlugin from '../../web/event.ts';
 
 const EXAMPLE_EVENT_TYPE = 'example';
 const EXAMPLE = new Event(EXAMPLE_EVENT_TYPE);

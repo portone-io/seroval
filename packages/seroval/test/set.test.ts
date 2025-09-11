@@ -12,7 +12,7 @@ import {
   toCrossJSONAsync,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const EXAMPLE = new Set([1, 2, 3]);
 

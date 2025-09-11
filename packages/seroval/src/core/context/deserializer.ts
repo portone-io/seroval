@@ -4,18 +4,18 @@ import {
   SYMBOL_REF,
   SerovalNodeType,
   SerovalObjectFlags,
-} from '../constants';
+} from '../constants.ts';
 import {
   SerovalDeserializationError,
   SerovalMissingInstanceError,
   SerovalMissingPluginError,
   SerovalUnsupportedNodeError,
-} from '../errors';
-import type { Plugin, PluginAccessOptions, SerovalMode } from '../plugin';
-import { getReference } from '../reference';
-import type { Stream } from '../stream';
-import { createStream, streamToAsyncIterable } from '../stream';
-import { deserializeString } from '../string';
+} from '../errors.ts';
+import type { Plugin, PluginAccessOptions, SerovalMode } from '../plugin.ts';
+import { getReference } from '../reference.ts';
+import type { Stream } from '../stream.ts';
+import { createStream, streamToAsyncIterable } from '../stream.ts';
+import { deserializeString } from '../string.ts';
 import type {
   SerovalAggregateErrorNode,
   SerovalArrayBufferNode,
@@ -48,17 +48,17 @@ import type {
   SerovalStreamReturnNode,
   SerovalStreamThrowNode,
   SerovalTypedArrayNode,
-} from '../types';
-import assert from '../utils/assert';
-import type { Deferred } from '../utils/deferred';
-import { createDeferred } from '../utils/deferred';
-import type { Sequence } from '../utils/iterator-to-sequence';
-import { sequenceToIterator } from '../utils/iterator-to-sequence';
+} from '../types.ts';
+import assert from '../utils/assert.ts';
+import type { Deferred } from '../utils/deferred.ts';
+import { createDeferred } from '../utils/deferred.ts';
+import type { Sequence } from '../utils/iterator-to-sequence.ts';
+import { sequenceToIterator } from '../utils/iterator-to-sequence.ts';
 import type {
   BigIntTypedArrayValue,
   TypedArrayValue,
-} from '../utils/typed-array';
-import { getTypedArrayConstructor } from '../utils/typed-array';
+} from '../utils/typed-array.ts';
+import { getTypedArrayConstructor } from '../utils/typed-array.ts';
 
 function applyObjectFlag(obj: unknown, flag: SerovalObjectFlags): unknown {
   switch (flag) {

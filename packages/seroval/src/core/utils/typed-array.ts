@@ -1,4 +1,4 @@
-import { SerovalUnknownTypedArrayError } from '../errors';
+import { SerovalUnknownTypedArrayError } from '../errors.ts';
 
 type TypedArrayConstructor =
   | Int8ArrayConstructor

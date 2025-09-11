@@ -8,7 +8,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import FilePlugin from '../../web/file';
+import FilePlugin from '../../web/file.ts';
 
 const EXAMPLE = new File(['Hello World'], 'hello.txt', {
   type: 'text/plain',

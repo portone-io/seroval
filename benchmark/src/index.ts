@@ -2,29 +2,29 @@ import util from 'util';
 import { suite, add, cycle, complete, save } from 'benny';
 
 // fixtures
-import circularDedupe from './fixtures/circular-dedupe';
-import circularSimple from './fixtures/circular-simple';
-import dedupeObject from './fixtures/dedupe-object';
-import largeCircularCollection from './fixtures/large-circular-collection';
-import largeComplexCollection from './fixtures/large-complex-collection';
-import largeDedupeCollection from './fixtures/large-dedupe-collection';
-import largeInvalidKeysCollection from './fixtures/large-invalid-keys-collection';
-import largeSimpleCollection from './fixtures/large-simple-collection';
-import simpleObject from './fixtures/simple-object';
-import smallCollection from './fixtures/small-collection';
+import circularDedupe from './fixtures/circular-dedupe.ts';
+import circularSimple from './fixtures/circular-simple.ts';
+import dedupeObject from './fixtures/dedupe-object.ts';
+import largeCircularCollection from './fixtures/large-circular-collection.ts';
+import largeComplexCollection from './fixtures/large-complex-collection.ts';
+import largeDedupeCollection from './fixtures/large-dedupe-collection.ts';
+import largeInvalidKeysCollection from './fixtures/large-invalid-keys-collection.ts';
+import largeSimpleCollection from './fixtures/large-simple-collection.ts';
+import simpleObject from './fixtures/simple-object.ts';
+import smallCollection from './fixtures/small-collection.ts';
 
 // tools
-import * as devalue from './tools/devalue';
-import * as flatted from './tools/flatted';
-import * as json from './tools/json';
-import * as njson from './tools/next-json';
-import * as oson from './tools/oson';
-import * as serializeJS from './tools/serialize-javascript';
-import * as seroval from './tools/seroval';
-import * as superjson from './tools/superjson';
-import * as tosource from './tools/tosource';
-import * as turboStream from './tools/turbo-stream';
-import * as warp10 from './tools/warp10';
+import * as devalue from './tools/devalue.ts';
+import * as flatted from './tools/flatted.ts';
+import * as json from './tools/json.ts';
+import * as njson from './tools/next-json.ts';
+import * as oson from './tools/oson.ts';
+import * as serializeJS from './tools/serialize-javascript.ts';
+import * as seroval from './tools/seroval.ts';
+import * as superjson from './tools/superjson.ts';
+import * as tosource from './tools/tosource.ts';
+import * as turboStream from './tools/turbo-stream.ts';
+import * as warp10 from './tools/warp10.ts';
 
 const tools = [
   devalue,

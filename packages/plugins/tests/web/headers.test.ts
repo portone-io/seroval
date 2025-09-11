@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import HeadersPlugin from '../../web/headers';
+import HeadersPlugin from '../../web/headers.ts';
 
 const EXAMPLE = new Headers([
   ['Content-Type', 'text/plain'],

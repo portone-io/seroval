@@ -1,5 +1,5 @@
-import { Feature } from '../compat';
-import { ERROR_CONSTRUCTOR_STRING, ErrorConstructorTag } from '../constants';
+import { Feature } from '../compat.ts';
+import { ERROR_CONSTRUCTOR_STRING, ErrorConstructorTag } from '../constants.ts';
 
 type ErrorValue =
   | Error

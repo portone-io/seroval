@@ -1,4 +1,4 @@
-import { serialize } from 'seroval';
+import { serialize } from './src/index.ts';
 
 const object = {
   number: [Math.random(), -0, NaN, Infinity, -Infinity],

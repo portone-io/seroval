@@ -10,7 +10,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import RequestPlugin from '../../web/request';
+import RequestPlugin from '../../web/request.ts';
 
 const EXAMPLE_URL = 'http://localhost:3000';
 const EXAMPLE_BODY = 'Hello World!';

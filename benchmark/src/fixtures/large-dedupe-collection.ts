@@ -1,4 +1,4 @@
-import getData from './large-simple-collection';
+import getData from './large-simple-collection.ts';
 
 export default () => {
   const result = getData().slice(0, 250);

@@ -1,11 +1,11 @@
-import { SerovalNodeType } from '../constants';
-import type { BaseSerializerContextOptions } from '../context/serializer';
-import BaseSerializerContext from '../context/serializer';
-import { GLOBAL_CONTEXT_REFERENCES } from '../keys';
-import type { SerovalMode } from '../plugin';
-import { serializeString } from '../string';
-import type { SerovalNode } from '../types';
-import type { CrossContextOptions } from './parser';
+import { SerovalNodeType } from '../constants.ts';
+import type { BaseSerializerContextOptions } from '../context/serializer.ts';
+import BaseSerializerContext from '../context/serializer.ts';
+import { GLOBAL_CONTEXT_REFERENCES } from '../keys.ts';
+import type { SerovalMode } from '../plugin.ts';
+import { serializeString } from '../string.ts';
+import type { SerovalNode } from '../types.ts';
+import type { CrossContextOptions } from './parser.ts';
 
 export interface CrossSerializerContextOptions
   extends BaseSerializerContextOptions,

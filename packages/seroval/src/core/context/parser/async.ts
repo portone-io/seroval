@@ -20,22 +20,22 @@ import {
   createStreamThrowNode,
   createStringNode,
   createTypedArrayNode,
-} from '../../base-primitives';
-import { Feature } from '../../compat';
-import { NIL, SerovalNodeType } from '../../constants';
-import { SerovalParserError, SerovalUnsupportedTypeError } from '../../errors';
+} from '../../base-primitives.ts';
+import { Feature } from '../../compat.ts';
+import { NIL, SerovalNodeType } from '../../constants.ts';
+import { SerovalParserError, SerovalUnsupportedTypeError } from '../../errors.ts';
 import {
   FALSE_NODE,
   NULL_NODE,
   TRUE_NODE,
   UNDEFINED_NODE,
-} from '../../literals';
-import { createSerovalNode } from '../../node';
-import { OpaqueReference } from '../../opaque-reference';
-import { SpecialReference } from '../../special-reference';
-import type { Stream } from '../../stream';
-import { createStreamFromAsyncIterable, isStream } from '../../stream';
-import { serializeString } from '../../string';
+} from '../../literals.ts';
+import { createSerovalNode } from '../../node.ts';
+import { OpaqueReference } from '../../opaque-reference.ts';
+import { SpecialReference } from '../../special-reference.ts';
+import type { Stream } from '../../stream.ts';
+import { createStreamFromAsyncIterable, isStream } from '../../stream.ts';
+import { serializeString } from '../../string.ts';
 import type {
   SerovalAggregateErrorNode,
   SerovalArrayNode,
@@ -54,15 +54,15 @@ import type {
   SerovalSetNode,
   SerovalStreamConstructorNode,
   SerovalTypedArrayNode,
-} from '../../types';
-import { getErrorOptions } from '../../utils/error';
-import { iteratorToSequence } from '../../utils/iterator-to-sequence';
-import promiseToResult from '../../utils/promise-to-result';
+} from '../../types.ts';
+import { getErrorOptions } from '../../utils/error.ts';
+import { iteratorToSequence } from '../../utils/iterator-to-sequence.ts';
+import promiseToResult from '../../utils/promise-to-result.ts';
 import type {
   BigIntTypedArrayValue,
   TypedArrayValue,
-} from '../../utils/typed-array';
-import { BaseParserContext, ParserNodeType } from '../parser';
+} from '../../utils/typed-array.ts';
+import { BaseParserContext, ParserNodeType } from '../parser.ts';
 
 type ObjectLikeNode =
   | SerovalObjectNode

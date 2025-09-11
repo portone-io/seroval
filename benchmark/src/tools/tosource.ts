@@ -3,7 +3,7 @@ import tosource from 'tosource';
 export const name = 'tosource';
 
 export function toString(data: unknown) {
-  return tosource(data);
+  return tosource.default(data);
 }
 
 export function fromString(str: string) {

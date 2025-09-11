@@ -54,10 +54,12 @@ interface AbortSignalAbortNode {
 }
 
 class AbortSignalAbort {
-  constructor(
-    public controller: AbortSignalController,
-    public reason: unknown,
-  ) {}
+  public controller: AbortSignalController;
+  public reason: unknown;
+  constructor(controller: AbortSignalController, reason: unknown) {
+    this.controller = controller;
+    this.reason = reason;
+  }
 }
 
 const AbortSignalAbortPlugin = createPlugin<
@@ -95,16 +97,16 @@ const AbortSignalAbortPlugin = createPlugin<
   },
 });
 
-const enum AbortSignalState {
-  Pending = 0,
-  Aborted = 1,
-  Streaming = 2,
-}
+const AbortSignalState = {
+  Pending: 0,
+  Aborted: 1,
+  Streaming: 2,
+} as const;
 
 type AbortSignalNode =
-  | { type: AbortSignalState.Pending }
-  | { type: AbortSignalState.Aborted; reason: SerovalNode }
-  | { type: AbortSignalState.Streaming; controller: SerovalNode };
+  | { type: typeof AbortSignalState.Pending }
+  | { type: typeof AbortSignalState.Aborted; reason: SerovalNode }
+  | { type: typeof AbortSignalState.Streaming; controller: SerovalNode };
 
 const AbortSignalPlugin = createPlugin<AbortSignal, AbortSignalNode>({
   tag: 'seroval-plugins/web/AbortSignal',

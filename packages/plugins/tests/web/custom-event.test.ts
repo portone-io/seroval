@@ -14,7 +14,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import CustomEventPlugin from '../../web/custom-event';
+import CustomEventPlugin from '../../web/custom-event.ts';
 
 const EXAMPLE_EVENT_TYPE = 'example';
 const EXAMPLE_DETAIL: Record<string, unknown> = {};

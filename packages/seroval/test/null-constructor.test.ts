@@ -15,7 +15,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 const EXAMPLE = Object.assign(Object.create(null), {
   example: 'valid identifier',

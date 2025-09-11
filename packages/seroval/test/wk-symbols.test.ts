@@ -12,7 +12,7 @@ import {
   toCrossJSONStream,
   toJSON,
   toJSONAsync,
-} from '../src';
+} from '../src/index.ts';
 
 describe('well-known symbols', () => {
   describe('serialize', () => {

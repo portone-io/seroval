@@ -8,7 +8,7 @@ import {
   toJSONAsync,
 } from 'seroval';
 import { describe, expect, it } from 'vitest';
-import BlobPlugin from '../../web/blob';
+import BlobPlugin from '../../web/blob.ts';
 
 const EXAMPLE = new Blob(['Hello World'], {
   type: 'text/plain',

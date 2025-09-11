@@ -1,9 +1,9 @@
 import {
   SerovalMissingReferenceError,
   SerovalMissingReferenceForIdError,
-} from '..';
-import { REFERENCES_KEY } from './keys';
-import assert from './utils/assert';
+} from '../index.ts';
+import { REFERENCES_KEY } from './keys.ts';
+import assert from './utils/assert.ts';
 
 const REFERENCE = new Map<unknown, string>();
 const INV_REFERENCE = new Map<string, unknown>();

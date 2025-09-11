@@ -1,4 +1,4 @@
-import { SerovalObjectFlags } from '../constants';
+import { SerovalObjectFlags } from '../constants.ts';
 
 export function getObjectFlag(obj: unknown): SerovalObjectFlags {
   if (Object.isFrozen(obj)) {
