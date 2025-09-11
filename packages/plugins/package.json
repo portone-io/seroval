@@ -21,6 +21,7 @@
     "seroval": "^1.0"
   },
   "scripts": {
+    "typecheck": "tsc",
     "test": "vitest",
     "test:ui": "vitest --ui"
   },

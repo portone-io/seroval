@@ -17,6 +17,7 @@
     "vitest": "catalog:"
   },
   "scripts": {
+    "typecheck": "tsc",
     "test": "vitest",
     "test:ui": "vitest --ui"
   },
