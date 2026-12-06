@@ -7,9 +7,9 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
-          version: 8
+          version: 12.26.0
           run_install: true
 
       - uses: actions/setup-node@v4

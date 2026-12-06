@@ -10,3 +10,6 @@ catalog:
 
 onlyBuiltDependencies:
   - esbuild
+
+preferWorkspacePackages: true
+linkWorkspacePackages: true
